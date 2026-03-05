@@ -1,0 +1,14 @@
+{
+  "name": "SheenClean Route Builder",
+  "short_name": "SC Routes",
+  "description": "Weekly pool service route planner",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a2e4a",
+  "theme_color": "#1a2e4a",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
